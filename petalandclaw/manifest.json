@@ -9,7 +9,7 @@
   "lang": "en",
   "scope": "./",
   "id": "/pwas/petalandclaw/",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "display_override": [
     "standalone"
   ],
@@ -50,5 +50,5 @@
       "purpose": "any"
     }
   ],
-  "x-build-stamp": "20261128223057"
+  "x-build-stamp": "20261128224246"
 }
