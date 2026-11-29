@@ -12,8 +12,8 @@
     <meta name="apple-mobile-web-app-title" content="Math Roller" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-DP82oEXW.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DUOCb-xl.css">
+    <script type="module" crossorigin src="./assets/index-D7FfeDSl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Br6eVkAB.css">
   <link rel="manifest" href="./manifest.json"></head>
   <body data-screen="boot">
     <div id="app">
@@ -42,6 +42,7 @@
         <button class="chip-btn" data-act="title" aria-label="Back"><span aria-hidden="true">←</span></button>
         <div class="star-count" aria-label="Stars"><span class="star-ico" aria-hidden="true">★</span><b id="home-stars">0</b></div>
       </header>
+      <button class="keep-going" id="btn-keep" data-act="keep" hidden><span class="kg-play" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M22 14 L52 32 L22 50 Z" /></svg></span><span class="kg-text"><b>Keep going</b><small id="keep-label"></small></span></button>
       <div class="mode-row">
         <button class="mode m-adv" data-act="worlds">
           <span class="mode-art" aria-hidden="true">🗺️</span><span class="mode-name">Mazes</span>
@@ -112,7 +113,14 @@
         <span class="prompt-text" id="prompt-text"></span>
         <span class="pips" id="pips"></span>
       </div>
-      <div class="hud-gems" id="hud-gems" hidden><span class="gem-ico" aria-hidden="true"></span><b id="gem-count">0/0</b></div>
+      <div class="hud-right">
+        <div class="hud-gems" id="hud-gems" hidden><span class="gem-ico" aria-hidden="true"></span><b id="gem-count">0/0</b></div>
+        <div class="hud-stars" id="hud-stars" aria-label="Stars you can still earn">
+          <span class="hs" id="hs0" title="Reach the cup"><i>★</i><em>🏁</em></span>
+          <span class="hs" id="hs1"><i>★</i><em id="hs1-ico">💎</em></span>
+          <span class="hs" id="hs2"><i>★</i><em id="hs2-ico">🎯</em></span>
+        </div>
+      </div>
       <div class="countdown" id="countdown" aria-live="polite"></div>
       <div class="toast" id="toast" aria-live="polite"></div>
     </section>
@@ -137,10 +145,24 @@
           <div class="sb"><span class="sbs">★</span><span class="sbr" id="sr1"></span></div>
           <div class="sb"><span class="sbs">★</span><span class="sbr" id="sr2"></span></div>
         </div>
+        <div class="result-next" id="result-next" hidden></div>
         <div class="result-row">
           <button class="block-btn b-sun small" data-act="again" aria-label="Play again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke-width="2.6" stroke-linecap="round"/><path d="M4 4v6h6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <button class="block-btn b-leaf big" data-act="next" aria-label="Next maze"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 14 L42 32 L18 50 Z"/><rect x="44" y="14" width="7" height="36" rx="3"/></svg></button>
           <button class="block-btn b-tomato small" data-act="quit" aria-label="Go home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="m-world" hidden role="dialog" aria-label="World complete">
+      <div class="card world-card">
+        <div class="world-badge" id="world-badge"></div>
+        <p class="world-title" id="world-title"></p>
+        <p class="world-stars" id="world-stars"></p>
+        <p class="world-sub">What a great place to take a break!</p>
+        <div class="result-row">
+          <button class="block-btn b-tomato small" data-act="world-home" aria-label="Go home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg></button>
+          <button class="block-btn b-leaf big" data-act="world-next" id="btn-world-next" aria-label="Next world"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 14 L42 32 L18 50 Z"/><rect x="44" y="14" width="7" height="36" rx="3"/></svg></button>
         </div>
       </div>
     </div>
