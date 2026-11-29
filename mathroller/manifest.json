@@ -9,7 +9,7 @@
   "lang": "en",
   "scope": "./",
   "id": "/pwas/mathroller/",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "display_override": [
     "fullscreen",
     "standalone"
@@ -96,5 +96,5 @@
       ]
     }
   ],
-  "x-build-stamp": "20261104002753"
+  "x-build-stamp": "20261129161752"
 }
