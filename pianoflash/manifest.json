@@ -9,7 +9,7 @@
   "lang": "en",
   "scope": "./",
   "id": "/pwas/pianoflash/",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "display_override": [
     "standalone",
     "fullscreen"
@@ -61,5 +61,5 @@
       ]
     }
   ],
-  "x-build-stamp": "20261120160558"
+  "x-build-stamp": "20261130043505"
 }
