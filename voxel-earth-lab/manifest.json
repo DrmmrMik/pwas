@@ -1,0 +1,51 @@
+{
+  "name": "Voxel Earth Lab (Prototype)",
+  "short_name": "VoxelEarth",
+  "description": "Early playtest prototype of Voxel Earth Lab: pour water, make a storm, erupt a volcano. Flat-screen only; nothing is sent anywhere.",
+  "id": "/pwas/voxel-earth-lab/",
+  "version": "0.0.1",
+  "start_url": "./index.html#p=island&tray=contextual",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#b0d6f0",
+  "theme_color": "#3478c4",
+  "prefer_related_applications": false,
+  "categories": [
+    "games",
+    "kids",
+    "education"
+  ],
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "x-build-stamp": "20261130123334"
+}
