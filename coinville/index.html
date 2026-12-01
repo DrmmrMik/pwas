@@ -13,8 +13,8 @@
   <link rel="icon" href="icons/icon-192.png" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <title>Coinville</title>
-  <script type="module" crossorigin src="./assets/index-keA2Utn6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CF55gQrh.css">
+  <script type="module" crossorigin src="./assets/index-CGw3RVtN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bs2GNiDq.css">
 <link rel="manifest" href="./manifest.json"></head>
 <body>
   <div id="stage"></div>
@@ -23,7 +23,7 @@
     <header id="topbar" class="panel">
       <button id="purse" class="chip purse" aria-label="Town Purse">
         <span class="coin-ico" aria-hidden="true"></span>
-        <span class="num" id="purseNum">250</span>
+        <span class="stack"><span class="num" id="purseNum">250</span><span class="delta" id="purseDelta" aria-hidden="true"></span></span>
         <span class="trend" id="purseTrend" aria-hidden="true"></span>
       </button>
       <div id="dial" class="dial" role="group" aria-label="Taxes">
@@ -83,7 +83,7 @@
 
   <div id="callUi" hidden>
     <div id="callText" class="panel call-text" role="status" aria-live="polite"></div>
-    <button id="callLeave" class="btn call-leave"></button>
+    <button id="callLeave" class="btn alt call-leave"></button>
   </div>
 
   <div id="modal" class="modal" hidden><div class="card panel" id="card"></div></div>
