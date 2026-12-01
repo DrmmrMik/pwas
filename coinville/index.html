@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#9fd6ef" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Coinville" />
+  <meta name="description" content="Build a cute little town and learn how money, taxes, and helpers like firefighters really work." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <title>Coinville</title>
+  <script type="module" crossorigin src="./assets/index-keA2Utn6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CF55gQrh.css">
+<link rel="manifest" href="./manifest.json"></head>
+<body>
+  <div id="stage"></div>
+
+  <div id="hud" hidden>
+    <header id="topbar" class="panel">
+      <button id="purse" class="chip purse" aria-label="Town Purse">
+        <span class="coin-ico" aria-hidden="true"></span>
+        <span class="num" id="purseNum">250</span>
+        <span class="trend" id="purseTrend" aria-hidden="true"></span>
+      </button>
+      <div id="dial" class="dial" role="group" aria-label="Taxes">
+        <button class="dial-step" data-d="-1" aria-label="Lower taxes">−</button>
+        <button class="dial-face" id="dialFace" aria-label="Tax dial">
+          <span class="dial-label">Taxes</span>
+          <span class="dial-pips" id="dialPips"></span>
+          <span class="dial-stop" id="dialStop">Medium</span>
+        </button>
+        <button class="dial-step" data-d="1" aria-label="Raise taxes">+</button>
+      </div>
+      <div id="meters" class="meters"></div>
+      <button id="mood" class="chip mood" aria-label="Town mood"><span id="moodFace"></span></button>
+      <div class="clock">
+        <span class="day" id="dayNum">Day 1</span>
+        <button id="speed0" class="round" aria-label="Pause"></button>
+        <button id="speed1" class="round" aria-label="Play"></button>
+        <button id="speed2" class="round" aria-label="Fast"></button>
+      </div>
+    </header>
+
+    <div id="goalBar" class="goal-bar" hidden></div>
+
+    <aside id="helpers" class="panel helpers" aria-label="Helpers">
+      <button class="helper" data-helper="pip" aria-label="Mayor Pip"></button>
+      <button class="helper" data-helper="chief" aria-label="Fire Chief"></button>
+      <button class="helper" data-helper="officer" aria-label="Officer Dee"></button>
+      <button class="helper" data-helper="ledger" aria-label="Ms. Ledger"></button>
+      <button class="helper small" data-helper="paper" aria-label="Newspaper"></button>
+      <button class="helper small" data-helper="parent" aria-label="Grown-ups"></button>
+    </aside>
+
+    <div id="zoom" class="zoom">
+      <button id="zoomIn" class="round big" aria-label="Zoom in">+</button>
+      <button id="zoomOut" class="round big" aria-label="Zoom out">−</button>
+    </div>
+
+    <footer id="tray" class="panel tray">
+      <div id="tools" class="tools"></div>
+      <button id="oops" class="tool oops" aria-label="Oops, undo">
+        <span class="ico oops-ico" aria-hidden="true"></span><span class="lbl">Oops</span>
+      </button>
+    </footer>
+
+    <div id="plan" class="plan" hidden>
+      <span class="plan-price" id="planPrice"></span>
+      <button id="planNo" class="round big no" aria-label="Cancel plan">✕</button>
+      <button id="planYes" class="round big yes" aria-label="Build it">✓</button>
+    </div>
+
+    <div id="say" class="say panel" hidden role="status" aria-live="polite">
+      <span id="sayWho" class="who"></span>
+      <span id="sayText" class="text"></span>
+      <button id="sayAgain" class="round" aria-label="Read it again"></button>
+    </div>
+  </div>
+
+  <div id="callUi" hidden>
+    <div id="callText" class="panel call-text" role="status" aria-live="polite"></div>
+    <button id="callLeave" class="btn call-leave"></button>
+  </div>
+
+  <div id="modal" class="modal" hidden><div class="card panel" id="card"></div></div>
+  <div id="boot" class="boot"><div class="boot-coin"></div></div>
+</body>
+</html>

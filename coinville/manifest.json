@@ -1,0 +1,67 @@
+{
+  "name": "Coinville – Town & Money Builder",
+  "short_name": "Coinville",
+  "description": "Build a cute little town and learn how money, taxes, and helpers like firefighters really work.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#9fd6ef",
+  "theme_color": "#9fd6ef",
+  "lang": "en",
+  "scope": "./",
+  "id": "/pwas/coinville/",
+  "version": "1.0.0",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "categories": [
+    "games",
+    "education",
+    "kids"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/wide-town.png",
+      "sizes": "1280x894",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Build your own little town"
+    },
+    {
+      "src": "screenshots/wide-fire.png",
+      "sizes": "1280x894",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Help the fire crew your taxes pay for"
+    }
+  ],
+  "x-build-stamp": "20261201120538"
+}
