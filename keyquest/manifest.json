@@ -9,7 +9,7 @@
   "lang": "en",
   "scope": "./",
   "id": "/pwas/keyquest/",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "display_override": [
     "fullscreen",
     "standalone"
@@ -78,5 +78,5 @@
       ]
     }
   ],
-  "x-build-stamp": "20261130043446"
+  "x-build-stamp": "20261203021114"
 }
