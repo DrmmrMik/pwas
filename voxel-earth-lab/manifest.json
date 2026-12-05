@@ -4,7 +4,7 @@
   "description": "Early playtest prototype of Voxel Earth Lab: pour water, make a storm, erupt a volcano. Flat-screen only; nothing is sent anywhere.",
   "id": "/pwas/voxel-earth-lab/",
   "version": "0.0.1",
-  "start_url": "./index.html#p=island&tray=contextual",
+  "start_url": "./index.html#tray=contextual",
   "scope": "./",
   "display": "fullscreen",
   "display_override": [
@@ -47,5 +47,5 @@
       "purpose": "maskable"
     }
   ],
-  "x-build-stamp": "20261203121906"
+  "x-build-stamp": "20261205134135"
 }

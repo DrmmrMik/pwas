@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Voxel Earth Lab (Prototype)</title>
-  <script type="module" crossorigin src="./assets/index-B1z9sjXY.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CcQ_Ys2u.css">
+  <script type="module" crossorigin src="./assets/index-3kGp7kHz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-By2vX-Ic.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#3478c4">
 <link rel="icon" href="icons/icon-192.png">
@@ -20,6 +20,17 @@
   <div id="ghost" hidden></div>
   <div id="bubble" hidden>!</div>
   <button id="pause" class="util" aria-label="Pause"><span class="uface"><svg viewBox="0 0 48 48"><rect x="13" y="10" width="8" height="28" rx="2"/><rect x="27" y="10" width="8" height="28" rx="2"/></svg></span></button>
+  <div id="wcstrip" role="img" aria-label="Water cycle: sea, vapour, cloud, rain, river">
+    <span class="st" data-st="sea" title="Sea"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="8" fill="#facc15"/><g stroke="#f59e0b" stroke-width="3" stroke-linecap="round"><path d="M24 1v3M8 6l2 2M40 6l-2 2M3 15h3M42 15h3"/></g><path d="M2 32q6-6 11 0t11 0 11 0 11 0v14H2z" fill="#3b82f6"/></svg></span><i class="ar"></i>
+    <span class="st" data-st="vapour" title="Vapour (invisible)"><svg viewBox="0 0 48 48"><path d="M2 36q6-6 11 0t11 0 11 0 11 0v10H2z" fill="#3b82f6"/><g fill="#7dd3fc" stroke="#0ea5e9" stroke-width="1.5"><circle cx="13" cy="27" r="3"/><circle cx="25" cy="19" r="3.4"/><circle cx="35" cy="26" r="3"/><circle cx="19" cy="9" r="2.6"/><circle cx="32" cy="10" r="2.2"/></g></svg></span><i class="ar"></i>
+    <span class="st" data-st="cloud" title="Cloud"><svg viewBox="0 0 48 48"><path d="M12 36h24a8 8 0 0 0 0-16 11 11 0 0 0-21-2 9 9 0 0 0-3 18z" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2.5"/></svg></span><i class="ar"></i>
+    <span class="st" data-st="rain" title="Rain"><svg viewBox="0 0 48 48"><path d="M11 26h25a7.5 7.5 0 0 0 0-15 10.5 10.5 0 0 0-20-2 8.5 8.5 0 0 0-5 17z" fill="#64748b"/><g fill="#3b82f6"><path d="M16 30l-2.5 7a2.5 2.5 0 0 0 5 0z"/><path d="M25 30l-2.5 7a2.5 2.5 0 0 0 5 0z"/><path d="M34 30l-2.5 7a2.5 2.5 0 0 0 5 0z"/></g></svg></span><i class="ar"></i>
+    <span class="st" data-st="river" title="River back to the sea"><svg viewBox="0 0 48 48"><path d="M2 24Q14 4 26 18L46 28v18H2z" fill="#65a30d"/><path d="M22 12q5 8-3 13t2 10 12 9" stroke="#3b82f6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 40q6-5 10 0t10 0v6H26z" fill="#3b82f6"/></svg></span>
+    <span class="loop" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M38 14a16 16 0 1 0 4 14" stroke="#475569" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M44 4v14H30z" fill="#475569"/></svg></span>
+  </div>
+  <button id="why" class="util mini" aria-label="Why?"><span class="uface"><svg viewBox="0 0 48 48"><text x="24" y="35" text-anchor="middle" font-size="34" font-weight="900" font-family="system-ui" style="fill:#374151">?</text></svg></span></button>
+  <button id="world" class="util" aria-label="World"><span class="uface"></span></button>
+  <div id="caption" hidden></div>
   <div id="stats" hidden></div>
   <div id="cam">
     <button class="util" data-cam="left" aria-label="Turn left"><span class="uface"><svg viewBox="0 0 48 48"><path d="M30 10 L14 24 L30 38z"/></svg></span></button>
@@ -35,10 +46,15 @@
       <h2>Paused</h2>
       <div class="row"><button data-book="island">Island</button><button data-book="volcano">Volcano</button></div>
       <div class="row"><button data-book="tray">Tray: <b id="trayName"></b></button><button data-book="words">Words: <b id="wordsName"></b></button></div>
+      <div class="row"><button data-book="strip">Water-cycle strip: <b id="stripName">on</b></button></div>
       <div class="row grown"><button data-book="download">Download session log</button><button data-book="newlog">Start a new log</button></div>
       <p class="note">Session log stays on this device until you download it. Nothing is sent anywhere.</p>
       <div class="row"><button data-book="resume" class="go">Back to play</button></div>
     </div>
+  </div>
+  <div id="picker" hidden>
+    <button class="card" data-world="island" aria-label="Island"></button>
+    <button class="card" data-world="volcano" aria-label="Volcano"></button>
   </div>
   <div id="dock"></div>
   <div id="sa"></div>
