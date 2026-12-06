@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Voxel Earth Lab (Prototype)</title>
-  <script type="module" crossorigin src="./assets/index-DSnyYuAb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-By2vX-Ic.css">
+  <script type="module" crossorigin src="./assets/index-xr5zygtc.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-76x-Q-2T.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#3478c4">
 <link rel="icon" href="icons/icon-192.png">
@@ -41,10 +41,11 @@
   <div id="scrim" hidden></div>
   <div id="paint" class="grid"></div>
   <div id="action" class="grid"></div>
+  <div id="more" class="grid"></div>
   <div id="book" hidden>
     <div class="sheet">
       <h2>Paused</h2>
-      <div class="row"><button data-book="island">Island</button><button data-book="volcano">Volcano</button></div>
+      <div class="row worlds"><button data-book="island">Island</button><button data-book="volcano">Volcano</button><button data-book="volcanoisland">Volcano Island</button><button data-book="fireice">Fire and Ice</button><button data-book="terrarium">Terrarium</button></div>
       <div class="row"><button data-book="tray">Tray: <b id="trayName"></b></button><button data-book="words">Words: <b id="wordsName"></b></button></div>
       <div class="row"><button data-book="boom">Boom size: <b id="boomName">big</b></button></div>
       <div class="row"><button data-book="strip">Water-cycle strip: <b id="stripName">on</b></button></div>
@@ -56,6 +57,9 @@
   <div id="picker" hidden>
     <button class="card" data-world="island" aria-label="Island"></button>
     <button class="card" data-world="volcano" aria-label="Volcano"></button>
+    <button class="card" data-world="volcanoisland" aria-label="Volcano Island"></button>
+    <button class="card" data-world="fireice" aria-label="Fire and Ice"></button>
+    <button class="card" data-world="terrarium" aria-label="Terrarium"></button>
   </div>
   <div id="dock"></div>
   <div id="sa"></div>
