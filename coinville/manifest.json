@@ -9,7 +9,7 @@
   "lang": "en",
   "scope": "./",
   "id": "/pwas/coinville/",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "display_override": [
     "fullscreen",
     "standalone"
@@ -63,5 +63,5 @@
       "label": "Help the fire crew your taxes pay for"
     }
   ],
-  "x-build-stamp": "20261205182319"
+  "x-build-stamp": "20261206193859"
 }
