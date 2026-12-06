@@ -69,7 +69,7 @@ kbd { font: 11px var(--f-mono); border: 1px solid var(--line); border-bottom-wid
 @media (max-width: 860px) { .list { max-height: 300px; } }
 .item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; width: 100%; text-align: left; border: 0; background: transparent; color: var(--ink); padding: 8px 10px; border-radius: 7px; cursor: pointer; font: inherit; }
 .item:hover { background: var(--raised); }
-.item[aria-current="true"] { background: var(--heat-soft); box-shadow: inset 3px 0 0 var(--heat); }
+.item[aria-current="true"] { background: var(--heat-soft); box-shadow: inset 0 0 0 1px var(--heat); }
 .item b { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .item .bpm { font: 12px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums; align-self: center; }
 .item small { grid-column: 1 / -1; color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -82,7 +82,7 @@ kbd { font: 11px var(--f-mono); border: 1px solid var(--line); border-bottom-wid
 h2 { font: 700 30px/1.1 var(--f-display); margin: 2px 0 4px; text-wrap: balance; }
 .blurb { color: var(--muted); margin: 0; }
 .lcd { display: grid; grid-template-columns: repeat(3, auto); gap: 2px 18px; background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; font-variant-numeric: tabular-nums; }
-.lcd span { font: 10.5px var(--f-mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.lcd span { font: 11px var(--f-mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
 .lcd b { font: 600 20px var(--f-display); }
 .transport { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
 .btn { border: 1px solid var(--line); background: var(--raised); color: var(--ink); border-radius: 8px; min-height: 42px; padding: 0 14px; font: 600 14px var(--f-body); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
@@ -105,13 +105,12 @@ h2 { font: 700 30px/1.1 var(--f-display); margin: 2px 0 4px; text-wrap: balance;
 .grid { display: grid; gap: 3px; min-width: max-content; }
 .grid .lane { display: flex; align-items: center; gap: 6px; font: 12px var(--f-mono); color: var(--muted); padding-right: 8px; white-space: nowrap; }
 .grid .lane i { font-style: normal; width: 14px; text-align: center; }
-.grid .num { font: 10.5px var(--f-mono); color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+.grid .num { font: 11px var(--f-mono); color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
 .grid .num.beat { color: var(--ink); }
 .cell { width: 26px; height: 26px; border-radius: 4px; background: var(--cell); display: grid; place-items: center; font-size: 12px; color: var(--bg); position: relative; }
 .cell.beat { background: var(--beat); }
 .cell.on { color: var(--bg); }
 .cell.play { outline: 2px solid var(--heat); outline-offset: 1px; }
-.cell .p { position: absolute; right: 1px; bottom: -1px; font: 8px var(--f-mono); color: var(--bg); opacity: .85; }
 @media (max-width: 520px) { .cell { width: 20px; height: 22px; font-size: 10px; } }
 
 canvas { display: block; width: 100%; height: 220px; border-radius: 8px; background: var(--raised); }
@@ -135,7 +134,7 @@ canvas { display: block; width: 100%; height: 220px; border-radius: 8px; backgro
 .guide p { margin: 0 0 10px; max-width: 65ch; }
 .guide ol, .guide ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
 .guide li::marker { color: var(--heat); font-family: var(--f-mono); }
-.tip { border-left: 3px solid var(--heat); background: var(--heat-soft); padding: 8px 12px; border-radius: 0 6px 6px 0; margin: 10px 0; font-size: 14px; }
+.tip { border: 1px solid var(--heat); background: var(--heat-soft); padding: 8px 12px; border-radius: 6px; margin: 10px 0; font-size: 14px; }
 dl.sounds { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: 13.5px; }
 dl.sounds dt { font: 600 12px var(--f-mono); color: var(--heat); }
 dl.sounds dd { margin: 0; }
