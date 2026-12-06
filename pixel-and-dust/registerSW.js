@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pwas/pixel-and-dust/sw.js', { scope: '/pwas/pixel-and-dust/' })})}

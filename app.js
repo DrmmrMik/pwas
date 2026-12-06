@@ -244,11 +244,13 @@ async function loadProjects() {
           categories: manifest.categories || [primaryCat],
           primaryCategory: primaryCat,
           isEink: isEink,
+          // Optional manifest extension: apps that share a portal_section are grouped under one heading
+          // (e.g. "keybird" -> "Keybird · FM-1"), the same way eink_mode extends the manifest.
+          section: typeof manifest.portal_section === 'string' ? manifest.portal_section.toLowerCase() : null,
           startUrl: `${basePrefix}${folder}/${rawStart}`
         };
 
         appList.push(appData);
-        renderCard(appData);
       } catch (err) {
         console.error(`[Portal] Skipping folder "${folder}":`, err.message);
         // Render fallback card if it exists locally but manifest failed
@@ -262,13 +264,14 @@ async function loadProjects() {
           categories: ['utilities'],
           primaryCategory: 'utilities',
           isEink: folder.toLowerCase().includes('eink'),
+          section: null,
           startUrl: `./${folder}/index.html`
         };
         appList.push(appData);
-        renderCard(appData);
       }
     }
 
+    renderAll();
     updateFilterCounts();
     applyFilter();
   } catch (err) {
@@ -282,9 +285,41 @@ async function loadProjects() {
   }
 }
 
+// Portal sections: apps whose manifest names a portal_section are listed together under a heading, after the
+// ungrouped apps. Unknown section ids still group, titled by their id.
+const PORTAL_SECTIONS = {
+  keybird: { title: 'Keybird · FM-1', subtitle: 'Learn music on the M-VAVE FM-1 groovebox' }
+};
+
+function renderAll() {
+  appList.filter(a => !a.section).forEach(renderCard);
+  const sectionIds = [...new Set(appList.filter(a => a.section).map(a => a.section))];
+  sectionIds.forEach((id) => {
+    const meta = PORTAL_SECTIONS[id] || { title: id, subtitle: '' };
+    const header = document.createElement('div');
+    header.className = 'pwa-section-header';
+    header.dataset.section = id;
+    header.setAttribute('role', 'heading');
+    header.setAttribute('aria-level', '2');
+    const title = document.createElement('span');
+    title.className = 'pwa-section-title';
+    title.textContent = meta.title;
+    header.appendChild(title);
+    if (meta.subtitle) {
+      const sub = document.createElement('span');
+      sub.className = 'pwa-section-subtitle';
+      sub.textContent = meta.subtitle;
+      header.appendChild(sub);
+    }
+    pwaGrid.appendChild(header);
+    appList.filter(a => a.section === id).forEach(renderCard);
+  });
+}
+
 function renderCard(app) {
   const card = document.createElement('div');
   card.className = 'pwa-card';
+  if (app.section) card.dataset.section = app.section;
   card.dataset.name = app.name.toLowerCase();
   card.dataset.shortName = app.shortName.toLowerCase();
   card.dataset.desc = app.description.toLowerCase();
@@ -451,6 +486,12 @@ function applyFilter() {
     } else {
       card.style.display = 'none';
     }
+  });
+
+  // A section heading shows only while one of its apps is visible
+  Array.from(pwaGrid.getElementsByClassName('pwa-section-header')).forEach((header) => {
+    const anyVisible = Array.from(cards).some((c) => c.dataset.section === header.dataset.section && c.style.display !== 'none');
+    header.style.display = anyVisible ? 'flex' : 'none';
   });
 
   // Handle empty search / filter state

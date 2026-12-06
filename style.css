@@ -875,3 +875,17 @@ html.eink-mode .offline-banner { background: #222; color: #fff; }
   0% { background: #000; color: #fff; }
   100% { background: #fff; color: #000; }
 }
+
+/* Portal sections (manifest portal_section), e.g. "Keybird · FM-1" */
+.pwa-section-header {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-glass, rgba(255,255,255,0.1));
+}
+.pwa-section-title { font-size: 1.15rem; font-weight: 700; color: var(--text-primary); }
+.pwa-section-subtitle { font-size: 0.9rem; color: var(--text-secondary); }
