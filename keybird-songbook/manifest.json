@@ -1,7 +1,7 @@
 {
   "name": "Pixel & Dust Songbook",
   "short_name": "P&D Songs",
-  "description": "Listen to every Pixel & Dust song (56) and groove (43) for the M-VAVE FM-1: lo-fi Christmas, video game and American classics.",
+  "description": "Listen to every Pixel & Dust song (56) and groove (44) for the M-VAVE FM-1: lo-fi Christmas, video game and American classics.",
   "version": "1.0.0",
   "start_url": "./index.html",
   "scope": "./",
@@ -45,6 +45,6 @@
       "purpose": "maskable"
     }
   ],
-  "x-build-stamp": "20261206050307",
+  "x-build-stamp": "20261206141153",
   "id": "/pwas/keybird-songbook/"
 }
