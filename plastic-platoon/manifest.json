@@ -1,0 +1,63 @@
+{
+  "name": "Plastic Platoon — Sarge's Lane Assault",
+  "short_name": "Platoon",
+  "description": "Retro green army men toybox lane shooter! Flip math gates, build a plastic swarm, unlock weapons and specialists, and melt the Tan Empire.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1b2814",
+  "theme_color": "#2d4a1e",
+  "lang": "en",
+  "scope": "./",
+  "id": "/pwas/plastic-platoon/",
+  "version": "1.0.0",
+  "display_override": [
+    "standalone",
+    "fullscreen"
+  ],
+  "orientation": "portrait",
+  "categories": [
+    "games"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Deploy Mission",
+      "short_name": "Deploy",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "x-build-stamp": "20261217230417"
+}

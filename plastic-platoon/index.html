@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#2d4a1e" />
+    <meta
+      name="description"
+      content="Plastic Platoon: Sarge's Lane Assault — Free retro green army men toybox lane shooter PWA."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>Plastic Platoon — Sarge's Lane Assault</title>
+    <script type="module" crossorigin src="./assets/index-DxO7iHIy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-j2mgXs-8.css">
+  <link rel="manifest" href="./manifest.json"></head>
+  <body>
+    <div id="app-shell">
+      <div id="game-stage" aria-label="Plastic Platoon Battlefield"></div>
+      <div id="ui-layer"></div>
+    </div>
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
