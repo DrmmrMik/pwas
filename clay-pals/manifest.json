@@ -1,0 +1,65 @@
+{
+  "name": "Clay Pals — 3D Sculpt & Print Studio",
+  "short_name": "Clay Pals",
+  "description": "Sculpt clay in VR or on a tablet, then export print-ready STL and color 3MF files for the Bambu Lab A1.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1d2130",
+  "theme_color": "#1d2130",
+  "lang": "en",
+  "scope": "./",
+  "id": "/pwas/clay-pals/",
+  "version": "1.0.0",
+  "display_override": [
+    "standalone",
+    "fullscreen"
+  ],
+  "orientation": "any",
+  "categories": [
+    "games"
+  ],
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "screenshots/narrow.png",
+      "sizes": "375x812",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Sculpting a kitty magnet on a phone"
+    },
+    {
+      "src": "screenshots/wide.png",
+      "sizes": "1440x900",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "The Clay Pals studio on a laptop"
+    }
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "x-build-stamp": "20261219223341"
+}
